@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat em tempo real - Firebase + GitHub Pages</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>💬 Chat em tempo real</h1>
+
+  <div id="login">
+    <input id="nomeInput" placeholder="Digite seu nome" onkeypress="if(event.key==='Enter') entrarChat()">
+    <button onclick="entrarChat()">Entrar</button>
+  </div>
+
+  <div id="chat" style="display:none;">
+    <p>Você está logado como <b id="usuarioNome"></b></p>
+    <input id="msgInput" placeholder="Digite uma mensagem" onkeypress="if(event.key==='Enter') enviarMsg()">
+    <button onclick="enviarMsg()">Enviar</button>
+    <ul id="listaMsgs"></ul>
+  </div>
+
+  <!-- Nosso script -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
